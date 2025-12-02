@@ -1,10 +1,31 @@
 pipeline {
     agent any
+
     stages {
-        stage('Test') {
+
+        stage('Hello') {
             steps {
-                echo "Pipeline depuis GitHub OK"
+                echo "Hello World"
             }
         }
+
+        stage('Build') {
+            steps {
+                echo "Dev"
+            }
+        }
+
+        stage('Test') {
+            steps {
+                echo "Testing"
+            }
+        }
+
+        stage('Deploy') {
+            steps {
+                echo "Deploying..."
+            }
+        }
+
     }
 }
